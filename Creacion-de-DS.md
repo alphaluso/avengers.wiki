@@ -1,1 +1,1 @@
-[Referencia a la instalacion](instalacion)
+[Referencia a la instalacion](Install)
